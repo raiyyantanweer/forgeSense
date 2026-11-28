@@ -103,3 +103,8 @@ The platform comes pre-seeded with real-world Indian metallurgical facility data
   * **Net-Zero 2070 Route:** 100% Green Hydrogen DRI-EAF powered by dedicated solar & wind captive Open Access PPA.
 * **Project 2:** *Bellary Vijayanagar Heavy Metallurgy Complex* (JSW Steel, Karnataka)
   * Multi-unit smelting facility with southern regional grid accounting and circular slag valorization.
+
+
+
+<img width="1535" height="728" alt="Screenshot 2026-11-28 231410" src="https://github.com/user-attachments/assets/329d880a-9621-433a-9f1e-1b06f02aa2b9" />
+
